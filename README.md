@@ -15,6 +15,12 @@
 
 <p align="center"><a href="https://bughunter-blond.vercel.app"><strong>Website</strong></a>: specs, commands and the searchable catalog of 100 tools</p>
 
+<p align="center">
+  <a href="https://github.com/pastapomodoro/BugHunter/releases/download/v0.1.0/bughunter-trailer.mp4"><img src=".github/assets/trailer.gif" alt="BugHunter trailer: the agent reads the program's rules, finds subdomains, drops what is off limits, asks before touching the target, and shows what is new on the next run" width="800"></a>
+</p>
+
+<p align="center"><a href="https://github.com/pastapomodoro/BugHunter/releases/download/v0.1.0/bughunter-trailer.mp4">Trailer with sound</a> (MP4, 30 s)</p>
+
 BugHunter is an agent skill for **authorized** bug bounty recon. It reads a program's scope, runs the recon pipeline one step at a time, filters the lists it collects against that scope, and shows you what is new since the last run.
 
 The skill's own instructions are written in Italian. The scripts and the tool descriptions are in English.
