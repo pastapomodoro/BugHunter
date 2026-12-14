@@ -15,7 +15,11 @@
 
 <p align="center"><a href="https://bughunter-blond.vercel.app"><strong>Website</strong></a>: specs, commands and the searchable catalog of 100 tools</p>
 
-<p align="center"><a href="https://github.com/pastapomodoro/BugHunter/releases/download/v0.1.0/bughunter-trailer.mp4">Trailer with sound</a> (MP4, 30 s)</p>
+
+
+https://github.com/user-attachments/assets/e998ccfd-5014-4d78-b581-0386cbc7ee60
+
+
 
 BugHunter is an agent skill for **authorized** bug bounty recon. It reads a program's scope, runs the recon pipeline one step at a time, filters the lists it collects against that scope, and shows you what is new since the last run.
 
